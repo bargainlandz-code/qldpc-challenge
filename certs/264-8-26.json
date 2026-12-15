@@ -1,38 +1,36 @@
 {
- "d": 26,
- "d_exact": false,
- "d_lower": 2,
- "name": "[[264,8,26]]",
- "sides": {
-  "X": {
-   "exact": false,
-   "ladder": [
-    {
-     "W": 1,
-     "status": "UNSAT"
-    }
-   ],
-   "proved_min": 2,
-   "status": "UNSAT",
-   "value": 26
+  "d": 26,
+  "d_exact": false,
+  "d_lower": 20,
+  "ladder": {
+    "budget_per_side": 300.0,
+    "raised_from": 2,
+    "start": 1
   },
-  "Z": {
-   "exact": false,
-   "ladder": [
-    {
-     "W": 1,
-     "status": "UNSAT"
+  "name": "[[264,8,26]]",
+  "sides": {
+    "X": {
+      "exact": false,
+      "note": "lower bound 20",
+      "proved_min": 20,
+      "secs": 73.8,
+      "status": "TIMEOUT",
+      "value": 26
+    },
+    "Z": {
+      "exact": false,
+      "note": "lower bound 20",
+      "proved_min": 20,
+      "secs": 73.8,
+      "status": "TIMEOUT",
+      "value": 26
     }
-   ],
-   "proved_min": 2,
-   "status": "UNSAT",
-   "value": 26
+  },
+  "solver": "QEDist 0.1 aeb7006147b7 (yeon-lee/QEDist) exhaustive search",
+  "tlim_per_solve": 300.0,
+  "verification": {
+    "checks_sha256": "4efe81e7d4480726da040dcab06f1dff72417a46f2ed7f893038b671e44170cc",
+    "level": "solver",
+    "note": "raised by a later run of the tool that started at the filed bound; solver verdicts on both runs"
   }
- },
- "solver": "linear algebra (weight-one logical check)",
- "verification": {
-  "checks_sha256": "4efe81e7d4480726da040dcab06f1dff72417a46f2ed7f893038b671e44170cc",
-  "level": "solver",
-  "note": "Proved d >= 2 by exact linear algebra: no weight-1 logical exists on either side."
- }
 }
